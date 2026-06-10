@@ -1,0 +1,108 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "map.tmx",
+    "expandedProjectPaths": [
+    ],
+    "fileStates": {
+        "RPG Nature Tileset.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "background -1.tsx": {
+            "scaleInDock": 0.33,
+            "scaleInEditor": 0.75
+        },
+        "background -2.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 0.5
+        },
+        "background-3.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 0.33
+        },
+        "background.tsx": {
+            "scaleInDock": 1.5,
+            "scaleInEditor": 0.25
+        },
+        "background1.tsx": {
+            "scaleInDock": 0.33,
+            "scaleInEditor": 1
+        },
+        "caverne-decoration.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "caverne-simple.tsx": {
+            "scaleInDock": 0.75,
+            "scaleInEditor": 2
+        },
+        "caverne.tsx": {
+            "scaleInDock": 0.75,
+            "scaleInEditor": 1
+        },
+        "decoration-caverne-background.tsx": {
+            "scaleInDock": 0.25,
+            "scaleInEditor": 0.75
+        },
+        "dirt.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "fond d'écran.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 0.5
+        },
+        "jeu_bg.tsx": {
+            "scaleInDock": 0.33,
+            "scaleInEditor": 0.25
+        },
+        "map.tmx": {
+            "scale": 0.33,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": -1.5151515151515014,
+                "y": 1195.4545454545453
+            }
+        },
+        "map.tmx#background": {
+            "scaleInDock": 0.33
+        },
+        "mur.tsx": {
+            "scaleInDock": 0.33,
+            "scaleInEditor": 1
+        }
+    },
+    "last.imagePath": "C:/Users/JulesMasuy/Downloads",
+    "openFiles": [
+        "map.tmx",
+        "caverne.tsx",
+        "caverne-decoration.tsx",
+        "mur.tsx"
+    ],
+    "project": "",
+    "recentFiles": [
+        "mur.tsx",
+        "caverne-decoration.tsx",
+        "caverne.tsx",
+        "map.tmx",
+        "background1.tsx",
+        "decoration-caverne-background.tsx",
+        "background -1.tsx",
+        "background -2.tsx",
+        "background-3.tsx",
+        "RPG Nature Tileset.tsx",
+        "caverne-simple.tsx",
+        "background.tsx"
+    ],
+    "tileset.embedInMap": true,
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    },
+    "tileset.transparentColor": "#000000",
+    "tileset.useTransparentColor": true
+}

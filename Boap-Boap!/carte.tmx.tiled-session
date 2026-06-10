@@ -1,0 +1,86 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "map.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "Gray_Tile_Terrain (16 x 16).tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Scaffolding_and_BG_Parts (16 x 16).tsx": {
+            "scaleInDock": 0.75,
+            "scaleInEditor": 1
+        },
+        "background_ca.tsx": {
+            "scaleInDock": 0.33,
+            "scaleInEditor": 2
+        },
+        "caverne-decoration.tsx": {
+            "scaleInDock": 2
+        },
+        "caverne.tsx": {
+            "scaleInDock": 1
+        },
+        "decoration-caverne-background.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "desert.tsx": {
+            "scaleInDock": 0.75,
+            "scaleInEditor": 0.75
+        },
+        "map.tmx": {
+            "scale": 0.33,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 1404.5454545454545,
+                "y": 534.8484848484848
+            }
+        },
+        "map.tmx#background": {
+            "scaleInDock": 0.25
+        },
+        "mur.tsx": {
+            "scaleInDock": 1
+        },
+        "platforme.tsx": {
+            "scaleInDock": 1.5,
+            "scaleInEditor": 2
+        },
+        "rocheuse platformes.tsx": {
+            "scaleInDock": 0.25,
+            "scaleInEditor": 1
+        }
+    },
+    "last.imagePath": "C:/Users/JulesMasuy/Downloads",
+    "map.height": 1000,
+    "map.width": 2000,
+    "openFiles": [
+        "map.tmx",
+        "platforme.tsx",
+        "desert.tsx"
+    ],
+    "project": "carte.tmx.tiled-project",
+    "recentFiles": [
+        "desert.tsx",
+        "platforme.tsx",
+        "map.tmx",
+        "rocheuse platformes.tsx",
+        "Gray_Tile_Terrain (16 x 16).tsx",
+        "Scaffolding_and_BG_Parts (16 x 16).tsx",
+        "decoration-caverne-background.tsx",
+        "background_ca.tsx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    },
+    "tileset.transparentColor": "#000000",
+    "tileset.useTransparentColor": false
+}
